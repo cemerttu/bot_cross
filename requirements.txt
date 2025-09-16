@@ -1,0 +1,3 @@
+pandas
+numpy
+plotly   # optional if you later add plotting
